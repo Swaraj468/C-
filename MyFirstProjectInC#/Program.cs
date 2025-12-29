@@ -38,12 +38,32 @@ namespace MyFirstProjectInC_
             //int xk = 30,
             //    zk = 40,
             //    yk = 30; 
-            string Name = "Swaraj";
-            char letter = 'a';
-            Console.WriteLine("Your name is ");
-            Console.WriteLine(Name);
-            Console.WriteLine();
-            Console.WriteLine(letter);
+            //string Name = "Swaraj";
+            //char letter = 'a';
+            //Console.WriteLine("Your name is ");
+            //Console.WriteLine(Name);
+            //Console.WriteLine();
+            //Console.WriteLine(letter);
+
+            String textAge = "-23";
+            int age = Convert.ToInt32(textAge);
+            Console.WriteLine(age);
+
+            string textBigNumber = "-9000000";
+            long bigNumber = Convert.ToInt64(textBigNumber);
+            Console.WriteLine(bigNumber);
+
+            string textNegative = "-55.2";
+            double negative = Convert.ToDouble(textNegative);
+            Console.WriteLine(negative);
+
+            string textPrecision = "5.000001";
+            float precision = Convert.ToSingle(textPrecision);
+            Console.WriteLine(precision);
+
+            string textMoney = "14.99";
+            decimal money = Convert.ToDecimal(textMoney);
+            Console.WriteLine(money);
 
         }
     }
